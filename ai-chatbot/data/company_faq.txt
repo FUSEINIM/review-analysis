@@ -1,0 +1,408 @@
+# TechFlow Solutions - Customer Support FAQ
+
+## Company Information
+
+**About TechFlow Solutions**
+
+TechFlow Solutions is a leading cloud-based project management and collaboration platform founded in 2018. We help teams of all sizes streamline their workflows, improve productivity, and achieve their goals faster. Our platform serves over 50,000 companies worldwide across various industries including technology, healthcare, education, and finance.
+
+**Mission Statement**
+To empower teams with intelligent tools that make collaboration effortless and project management intuitive.
+
+**Contact Information**
+- Email: support@techflow.com
+- Phone: 1-800-TECHFLOW (1-800-832-4356)
+- Address: 123 Innovation Drive, San Francisco, CA 94105
+- Hours: Monday-Friday, 9:00 AM - 6:00 PM PST
+
+---
+
+## Account & Getting Started
+
+### How do I create an account?
+
+Creating a TechFlow account is simple:
+1. Visit www.techflow.com and click "Sign Up Free"
+2. Enter your email address and create a password
+3. Verify your email through the confirmation link
+4. Complete your profile setup
+5. Start your 14-day free trial
+
+You can also sign up using your Google, Microsoft, or Apple account for faster registration.
+
+### What are the system requirements?
+
+TechFlow works on:
+- **Web Browsers**: Chrome, Firefox, Safari, Edge (latest 2 versions)
+- **Desktop Apps**: Windows 10+, macOS 10.14+, Linux (Ubuntu 18.04+)
+- **Mobile Apps**: iOS 13+, Android 8.0+
+- **Internet**: Minimum 5 Mbps connection recommended
+
+### How do I reset my password?
+
+To reset your password:
+1. Go to the login page
+2. Click "Forgot Password?"
+3. Enter your registered email address
+4. Check your email for a reset link (valid for 24 hours)
+5. Click the link and create a new password
+6. Your password must be at least 8 characters with one uppercase, one number, and one special character
+
+If you don't receive the email within 5 minutes, check your spam folder or contact support.
+
+---
+
+## Pricing & Plans
+
+### What plans do you offer?
+
+We offer four pricing tiers:
+
+**Free Plan** - $0/month
+- Up to 5 team members
+- 2 GB storage
+- Basic project templates
+- Community support
+- Mobile apps included
+
+**Starter Plan** - $12/user/month (billed annually) or $15/month (monthly billing)
+- Up to 25 team members
+- 100 GB storage
+- Advanced project templates
+- Priority email support
+- Custom workflows
+- Integrations with 50+ apps
+
+**Professional Plan** - $24/user/month (billed annually) or $29/month (monthly billing)
+- Unlimited team members
+- 1 TB storage
+- All Starter features plus:
+- Advanced analytics and reporting
+- Custom branding
+- API access
+- 24/7 phone and chat support
+- Advanced security features
+
+**Enterprise Plan** - Custom pricing
+- Everything in Professional plus:
+- Dedicated account manager
+- Custom integrations
+- SLA guarantees
+- Advanced admin controls
+- On-premise deployment option
+- Training and onboarding support
+
+### Is there a free trial?
+
+Yes! All paid plans come with a 14-day free trial. No credit card required to start. You can explore all features of your chosen plan during the trial period. After the trial ends, you can choose to upgrade to a paid plan or continue with our Free plan.
+
+### Can I change my plan later?
+
+Absolutely! You can upgrade or downgrade your plan at any time:
+- **Upgrading**: Takes effect immediately, and you'll be charged the prorated difference
+- **Downgrading**: Takes effect at the end of your current billing cycle
+- **Canceling**: You can cancel anytime; your account remains active until the end of the paid period
+
+To change your plan, go to Settings > Billing > Change Plan.
+
+### What payment methods do you accept?
+
+We accept:
+- All major credit cards (Visa, Mastercard, American Express, Discover)
+- Debit cards
+- PayPal
+- Bank transfers (for Enterprise plans only)
+- Purchase orders (for annual Enterprise plans)
+
+All payments are processed securely through Stripe. We do not store your credit card information on our servers.
+
+### Do you offer refunds?
+
+We offer a 30-day money-back guarantee for annual subscriptions. If you're not satisfied within the first 30 days, contact our support team for a full refund. Monthly subscriptions are non-refundable, but you can cancel at any time to avoid future charges.
+
+---
+
+## Features & Functionality
+
+### What are the main features of TechFlow?
+
+TechFlow includes:
+- **Project Management**: Create projects, assign tasks, set deadlines, track progress
+- **Team Collaboration**: Real-time chat, video calls, file sharing, comments
+- **Workflow Automation**: Custom workflows, automated notifications, recurring tasks
+- **Time Tracking**: Built-in time tracker, timesheets, billable hours
+- **Reporting**: Customizable dashboards, analytics, export reports
+- **Integrations**: Connect with Slack, Google Workspace, Microsoft 365, Salesforce, and 100+ other tools
+- **Mobile Access**: Full-featured iOS and Android apps
+- **File Management**: Centralized file storage with version control
+
+### Can I integrate TechFlow with other tools?
+
+Yes! TechFlow integrates with over 100 popular business tools including:
+- Communication: Slack, Microsoft Teams, Zoom
+- Storage: Google Drive, Dropbox, OneDrive
+- Development: GitHub, GitLab, Jira, Bitbucket
+- CRM: Salesforce, HubSpot, Pipedrive
+- Accounting: QuickBooks, Xero, FreshBooks
+- Marketing: Mailchimp, HubSpot, Google Analytics
+
+You can also use our REST API to build custom integrations. API access is available on Professional and Enterprise plans.
+
+### How do I invite team members?
+
+To invite team members:
+1. Go to Settings > Team Members
+2. Click "Invite Members"
+3. Enter email addresses (you can add multiple at once)
+4. Assign roles (Admin, Member, or Guest)
+5. Click "Send Invitations"
+
+Team members will receive an email invitation with instructions to join your workspace. Guests have limited access and don't count toward your user limit.
+
+### Can I customize my workspace?
+
+Yes! Customization options include:
+- Custom branding (logo, colors) - Professional plan and above
+- Custom project templates
+- Custom fields and tags
+- Custom workflows and automation rules
+- Custom dashboards and reports
+- Custom user roles and permissions - Professional plan and above
+
+---
+
+## Data & Security
+
+### Is my data secure?
+
+Security is our top priority. We implement:
+- **Encryption**: AES-256 encryption at rest, TLS 1.3 in transit
+- **Data Centers**: SOC 2 Type II certified facilities with 99.9% uptime
+- **Backups**: Automated daily backups with 30-day retention
+- **Access Control**: Two-factor authentication (2FA), SSO support (Enterprise)
+- **Compliance**: GDPR, CCPA, HIPAA (Enterprise), SOC 2 compliant
+- **Monitoring**: 24/7 security monitoring and threat detection
+
+### Where is my data stored?
+
+Your data is stored in secure data centers located in:
+- United States (primary)
+- European Union (for EU customers)
+- Asia-Pacific (for APAC customers)
+
+Enterprise customers can choose their preferred data region. All data centers are ISO 27001 and SOC 2 certified.
+
+### Do you offer data export?
+
+Yes! You can export your data at any time:
+- **Individual exports**: Export projects, tasks, or reports as CSV, Excel, or PDF
+- **Bulk export**: Download all your workspace data (Settings > Data Export)
+- **API access**: Use our API to programmatically access your data
+
+Data exports are available on all plans. Enterprise customers can request custom export formats.
+
+### What happens to my data if I cancel?
+
+If you cancel your subscription:
+- Your data remains accessible for 30 days after cancellation
+- You can export all your data during this period
+- After 30 days, your data is permanently deleted from our servers
+- We can provide a final data export upon request (within the 30-day window)
+
+Enterprise customers can arrange for extended data retention periods.
+
+---
+
+## Support & Troubleshooting
+
+### How can I contact support?
+
+Support options vary by plan:
+
+**Free Plan**:
+- Community forums
+- Help center articles
+- Email support (48-hour response time)
+
+**Starter Plan**:
+- All Free plan options plus:
+- Priority email support (24-hour response time)
+
+**Professional Plan**:
+- All Starter plan options plus:
+- Live chat support (business hours)
+- Phone support (24/7)
+- Video call support (by appointment)
+
+**Enterprise Plan**:
+- All Professional plan options plus:
+- Dedicated account manager
+- Priority support queue
+- Custom SLA agreements
+
+### What are your support hours?
+
+- **Email Support**: 24/7 (response times vary by plan)
+- **Live Chat**: Monday-Friday, 6:00 AM - 8:00 PM PST
+- **Phone Support**: 24/7 for Professional and Enterprise plans
+- **Community Forums**: Always available
+
+### I'm having trouble logging in. What should I do?
+
+Common login issues and solutions:
+
+**Forgot Password**: Use the "Forgot Password" link on the login page
+
+**Account Locked**: After 5 failed login attempts, your account is locked for 30 minutes. Wait or contact support to unlock immediately.
+
+**Browser Issues**: Clear your cache and cookies, or try a different browser
+
+**2FA Problems**: If you've lost access to your 2FA device, contact support with your account email and we'll help you regain access
+
+**Email Not Recognized**: Make sure you're using the correct email address. Check if you signed up with a social login (Google, Microsoft, Apple).
+
+### The app is running slowly. How can I fix this?
+
+Try these troubleshooting steps:
+
+1. **Check your internet connection**: Minimum 5 Mbps recommended
+2. **Clear browser cache**: Settings > Privacy > Clear Browsing Data
+3. **Update your browser**: Use the latest version
+4. **Disable browser extensions**: Some extensions can interfere with TechFlow
+5. **Try the desktop app**: Often faster than web browsers
+6. **Check our status page**: Visit status.techflow.com for any ongoing issues
+
+If problems persist, contact support with details about your browser, operating system, and the specific issue.
+
+---
+
+## Mobile App
+
+### Is there a mobile app?
+
+Yes! TechFlow has full-featured mobile apps for:
+- **iOS**: Available on the App Store (iOS 13+)
+- **Android**: Available on Google Play (Android 8.0+)
+
+The mobile apps include all core features: project management, task creation, team chat, file uploads, notifications, and time tracking.
+
+### Do mobile apps work offline?
+
+Yes! The mobile apps support offline mode:
+- View projects and tasks
+- Create and edit tasks
+- Add comments
+- Track time
+
+Changes sync automatically when you reconnect to the internet. Note: Real-time collaboration features require an internet connection.
+
+### Are mobile apps included in all plans?
+
+Yes! Mobile apps are included free with all plans, including the Free plan. There are no additional charges for mobile access.
+
+---
+
+## Billing & Invoices
+
+### How does billing work?
+
+Billing details:
+- **Monthly plans**: Charged on the same day each month
+- **Annual plans**: Charged once per year (save 20%)
+- **User-based pricing**: You're charged per active user
+- **Automatic billing**: Payments are processed automatically
+- **Prorated charges**: If you add users mid-cycle, you're charged a prorated amount
+
+### Can I get an invoice?
+
+Yes! Invoices are automatically generated and emailed after each payment. You can also:
+- Download invoices from Settings > Billing > Invoice History
+- Request custom invoices with your company details (Enterprise)
+- Set up automatic invoice forwarding to your accounting department
+
+### What if my payment fails?
+
+If a payment fails:
+1. We'll retry the payment after 3 days
+2. You'll receive an email notification
+3. Update your payment method in Settings > Billing
+4. If payment fails after 3 attempts, your account will be downgraded to the Free plan
+5. Your data remains safe and accessible
+
+### Can I get a discount for nonprofits or education?
+
+Yes! We offer special pricing:
+- **Nonprofits**: 50% discount on all paid plans (verification required)
+- **Education**: 40% discount for schools and universities
+- **Students**: Free Professional plan for verified students
+
+To apply, contact sales@techflow.com with proof of eligibility.
+
+---
+
+## Privacy & Legal
+
+### What is your privacy policy?
+
+We take privacy seriously:
+- We never sell your data to third parties
+- We only collect data necessary to provide our services
+- You control who can access your data
+- We comply with GDPR, CCPA, and other privacy regulations
+- Full privacy policy available at: www.techflow.com/privacy
+
+### Are you GDPR compliant?
+
+Yes! We are fully GDPR compliant:
+- Data processing agreements available
+- EU data residency options
+- Right to access, correct, and delete data
+- Data portability support
+- Privacy by design principles
+
+### Do you have a Service Level Agreement (SLA)?
+
+SLAs are available for Enterprise customers and include:
+- 99.9% uptime guarantee
+- Priority support response times
+- Scheduled maintenance windows
+- Compensation for downtime exceeding SLA terms
+
+Contact our sales team to discuss custom SLA requirements.
+
+---
+
+## Additional Resources
+
+### Where can I find tutorials and training?
+
+We offer extensive learning resources:
+- **Help Center**: Searchable knowledge base with 500+ articles
+- **Video Tutorials**: YouTube channel with step-by-step guides
+- **Webinars**: Weekly live training sessions (free)
+- **Documentation**: Complete API and integration docs
+- **Community**: User forums and discussion boards
+- **Certification**: TechFlow Certified Administrator program (Professional and Enterprise)
+
+### Do you offer onboarding assistance?
+
+Onboarding support varies by plan:
+- **Free/Starter**: Self-service resources and email support
+- **Professional**: Onboarding webinar and email support
+- **Enterprise**: Dedicated onboarding specialist, custom training, and implementation support
+
+### Can I request new features?
+
+Absolutely! We love hearing from our users:
+- Submit feature requests at feedback.techflow.com
+- Vote on existing requests
+- Track feature development progress
+- Join our beta program to test new features early
+
+Popular requests are reviewed monthly by our product team.
+
+---
+
+**Last Updated**: December 2024
+
+For questions not covered in this FAQ, please contact our support team at support@techflow.com or call 1-800-TECHFLOW.
